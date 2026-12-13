@@ -1,12 +1,30 @@
 {
-  "name": "college-event-management-system",
-  "private": true,
+  "name": "college-event-management-server",
+  "version": "1.0.0",
+  "description": "College Event Management System Backend",
+  "main": "server.js",
   "scripts": {
-    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
-    "server": "npm run dev --prefix server",
-    "client": "npm run dev --prefix client"
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "seed:admin": "node seed/adminSeed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.4",
+    "nodemailer": "^10.6.1",
+    "qrcode": "^1.5.4",
+    "razorpay": "^2.9.8"
   },
   "devDependencies": {
-    "concurrently": "^9.2.0"
+    "mongodb-memory-server": "^11.3.0",
+    "nodemon": "^3.1.7"
+  },
+  "engines": {
+    "node": ">=20.0.0"
   }
 }
